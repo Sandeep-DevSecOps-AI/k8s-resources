@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx
+  namespace: roboshop
+spec:
+  containers:
+    - name: nginx
+      image: nginx:latest
+      ports:
+        - containerPort: 80
+      resources:
+        requests:
+          memory: "64Mi"
+          cpu: "150m"
+      env:
+        - name: project
+          value: roboshop
+        - name: course
+          value: "devops"
+      limits:
+        memory: "128Mi"
+        cpu: "500m"
