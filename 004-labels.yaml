@@ -3,7 +3,7 @@ kind: Pod
 metadata:
   name: labels
   namespace: roboshop
-  Labels:
+  labels:
     project: roboshop
     environment: dev
     purpose: poc
